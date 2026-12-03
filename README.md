@@ -1,16 +1,41 @@
-# Introduction to GitHub
+# SWYNEX-Model-or-API-Integration
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+## AI Student Performance Classification — Terminal Prototype
 
-Hey atharvasakpal2108!
+This project integrates a Scikit-learn model into an interactive Python terminal application with a professional dashboard-style display.
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+### Inputs
+- Daily study hours
+- Attendance percentage
+- Previous exam marks
 
-Remember, it's self-paced so feel free to take a break! ☕️
+### Output
+A demonstration category: `Good` or `Needs Improvement`.
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/atharvasakpal2108/SWYNEX-Model-or-API-Integration/issues/1)
+### Technologies
+Python, Pandas, Scikit-learn, and Rich.
 
----
+### Run the project
+1. Install Python 3.10 or later.
+2. Open a terminal in this folder.
+3. Install libraries: `pip install -r requirements.txt`
+4. Start the program: `python main.py`
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+### Example test values
+- Study hours: `5`
+- Attendance: `85`
+- Previous marks: `75`
 
+The program prints the actual prediction and evaluation metrics when run. Do not claim a result until you have executed the code.
+
+### Files
+- `main.py` — interactive terminal interface
+- `model.py` — model training, evaluation, and prediction
+- `dataset.csv` — synthetic demonstration dataset
+- `PROJECT-DOCUMENTATION.md` — task documentation
+- `SAMPLE-OUTPUT.md` — test instructions
+
+### Limitations and responsible use
+The dataset is synthetic, small, and uses illustrative labels. It contains no real student records. Model probability is not a guarantee of correctness. Do not use this prototype for grading, admissions, scholarships, or other consequential decisions. Real use would require consent-based representative data, privacy protection, fairness testing, and expert validation.
+
+After running the program, save your own terminal screenshot in `screenshots/` and upload it to this repository.
